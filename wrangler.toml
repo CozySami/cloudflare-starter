@@ -1,9 +1,9 @@
-name = "waline"
+name = "cloudflare-starter"
 main = "index.js"
 compatibility_date = "2026-09-30"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "waline"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "d8474df1-221f-4966-b3e5-e54ef6da158d"
 migrations_dir = "node_modules/@waline/worker/migrations"
